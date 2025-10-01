@@ -20,7 +20,7 @@ const ArtGallery = () => {
 
           <Link
             href={`/catalog/${card.id}`}
-            className="absolute inset-0  bg-black bg-opacity-40  flex flex-col justify-between items-start text-center text-black opacity-0 group-hover:opacity-100 transition-opacity duration-00 z-10 p-3"
+            className="absolute inset-0  bg-black bg-opacity-40  flex flex-col justify-between items-start text-center text-black opacity-0 group-hover:opacity-100 transition-opacity duration-0  p-3"
             style={{ backgroundColor: "rgba(0,0,0,0.5)" }}
           >
             <div className="flex items-start flex-col ">
