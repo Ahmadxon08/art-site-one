@@ -14,13 +14,13 @@ const FooterPage = () => {
         <div className="container mx-auto">
           <div className="flex w-full px-9   h-full justify-between py-4 items-center">
             <div className="hidden md:flex">
-              <h2 className="font-bold  text-white  text-2xl">
+              <h2 className="font-bold flex flex-col  text-white  text-2xl">
                 Subscribe to us{" "}
+                <span className="text-xl text-white  ">
+                  {" "}
+                  and stay tuned for the latest news
+                </span>{" "}
               </h2>
-              <span className="text-xl text-white  ">
-                {" "}
-                and stay tuned for the latest news
-              </span>{" "}
             </div>
             <div className=" flex justify-center md:justify-center mx-auto md:mx-0  gap-5 items-center">
               <a href="#">
