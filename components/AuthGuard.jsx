@@ -1,17 +1,24 @@
 "use client";
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import useAuthStore from "@/store/useAuthStore";
 
 const AuthGuard = ({ children }) => {
   const router = useRouter();
   const { user } = useAuthStore();
+  const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    if (user === null) {
+    setHydrated(true);
+  }, []);
+
+  useEffect(() => {
+    if (hydrated && user === null) {
       router.push("/register");
     }
-  }, [user, router]);
+  }, [hydrated, user, router]);
+
+  if (!hydrated) return null;
 
   return <>{children}</>;
 };
