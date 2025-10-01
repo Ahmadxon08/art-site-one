@@ -4,7 +4,7 @@ import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import useAuthStore from "@/store/useAuthStore"; // 🔑 import qilish
+import useAuthStore from "@/store/useAuthStore";
 import toast from "react-hot-toast";
 
 const RegisterSchema = Yup.object().shape({
